@@ -1,6 +1,6 @@
 # Hi, I'm Zaid Hazim Altai 👋
 
-### Front-End Developer | React.js | React Native
+### Web Developer | React.js | React Native
 
 I'm a self-taught developer passionate about building modern, responsive, and user-friendly web and mobile applications.
 
